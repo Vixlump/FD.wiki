@@ -1,0 +1,21 @@
+Index:
+* resolution:
+* fullscreen:
+* background:
+* image:
+* video:
+* sprite:
+* music:
+* sound:
+* item:
+* case:
+* click_box:
+* over_box:
+* print:
+* keypressed:
+* save:
+* load:
+* reset_items:
+* scene:
+* quit:
+* gui:

@@ -1,4 +1,5 @@
 Examples:
+* [Video Examples](https://github.com/Vixlump/FD/wiki/Video-Examples)
 
 Presets Index:
 * resolution:

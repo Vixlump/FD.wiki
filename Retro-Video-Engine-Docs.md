@@ -5,7 +5,7 @@ Presets Index:
 * [resolution:](https://github.com/Vixlump/FD/wiki/resolution)
 * [fullscreen:](https://github.com/Vixlump/FD/wiki/fullscreen)
 * [background:](https://github.com/Vixlump/FD/wiki/background)
-* image:
+* [image:](https://github.com/Vixlump/FD/wiki/image)
 * video:
 * sprite: (incomplete)
 * music:

@@ -1,4 +1,6 @@
-Index:
+Examples:
+
+Presets Index:
 * resolution:
 * fullscreen:
 * background:

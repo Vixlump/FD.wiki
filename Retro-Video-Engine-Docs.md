@@ -10,14 +10,14 @@ Presets Index:
 * sprite: (incomplete)
 * [music:](https://github.com/Vixlump/FD/wiki/music)
 * [sound:](https://github.com/Vixlump/FD/wiki/sound)
-* item:
+* [item:](https://github.com/Vixlump/FD/wiki/item)
 * case:
 * click_box:
 * over_box: (incomplete)
 * print:
 * keypressed: (incomplete)
-* save: (incomplete)
-* load: (incomplete)
+* save:
+* load:
 * reset_items:
 * scene:
 * quit:

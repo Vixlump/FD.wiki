@@ -7,18 +7,18 @@ Presets Index:
 * background:
 * image:
 * video:
-* sprite:
+* sprite: (incomplete)
 * music:
 * sound:
 * item:
 * case:
 * click_box:
-* over_box:
+* over_box: (incomplete)
 * print:
-* keypressed:
-* save:
-* load:
+* keypressed: (incomplete)
+* save: (incomplete)
+* load: (incomplete)
 * reset_items:
 * scene:
 * quit:
-* gui:
+* gui: (incomplete)

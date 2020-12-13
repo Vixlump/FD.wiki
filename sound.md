@@ -7,7 +7,7 @@ Code:
 
 Example:
 
-    * `resolution:`
+*     `resolution:`
 *     `500`
 *     `500`
 *     `sound:`

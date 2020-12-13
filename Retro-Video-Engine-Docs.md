@@ -21,4 +21,5 @@ Presets Index:
 * reset_items:
 * scene:
 * quit:
+* delay
 * gui: (incomplete)

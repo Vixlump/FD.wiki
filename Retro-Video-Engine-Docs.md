@@ -3,8 +3,8 @@ Examples:
 
 Presets Index:
 * [resolution:](https://github.com/Vixlump/FD/wiki/resolution)
-* fullscreen:
-* background:
+* [fullscreen:](https://github.com/Vixlump/FD/wiki/fullscreen)
+* [background:](https://github.com/Vixlump/FD/wiki/background)
 * image:
 * video:
 * sprite: (incomplete)

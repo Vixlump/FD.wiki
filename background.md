@@ -8,6 +8,9 @@ Code:
 5. int(x-scale)
 6. int(y-scale)
 
+Note:
+360_img, 360_vid and sta_vid are not yet implemented.
+
 Example:
 * `background:`
 * `sta_img`

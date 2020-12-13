@@ -9,7 +9,7 @@ Presets Index:
 * [video:](https://github.com/Vixlump/FD/wiki/video)
 * sprite: (incomplete)
 * [music:](https://github.com/Vixlump/FD/wiki/music)
-* sound:
+* [sound:](https://github.com/Vixlump/FD/wiki/sound)
 * item:
 * case:
 * click_box:

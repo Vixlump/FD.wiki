@@ -1,9 +1,9 @@
 Use: Items are predefined non constant values that can be used to manipulate game functionality. (Basically Variables)
 
 Code:
-item:
-string(item name)
-auto(item value)
+1. item:
+2. string(item name)
+3. auto(item value)
 
 Example:
 * `item:`

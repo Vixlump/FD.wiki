@@ -7,15 +7,15 @@ Code:
 
 Example:
 
-*     `resolution:`
-*     `500`
-*     `500`
-*     `sound:`
-*     `musicaudiofile.mp3`
-*     `loop`
-*     `image:`
-*     `0`
-*     `0`
-*     `100`
-*     `100`
-*     `red.png`
+* `resolution:`
+* `500`
+* `500`
+* `sound:`
+* `musicaudiofile.mp3`
+* `loop`
+* `image:`
+* `0`
+* `0`
+* `100`
+* `100`
+* `red.png`

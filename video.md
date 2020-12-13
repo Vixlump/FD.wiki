@@ -1,4 +1,8 @@
-use: Will loop play a video on the screen in stack ordered overlay.
+Use: Will loop play a video on the screen in stack ordered overlay.
+
+Note: Will also loop video audio.
+
+Note2: Will require instillation of provided Video Codecs Pack (K-Lite_Codec_Pack_1210_Full) in order to function for all video types.
 
 Code:
 1. video:

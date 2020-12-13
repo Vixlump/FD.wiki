@@ -6,13 +6,13 @@ Code:
 3. int(height)
 
 Example:
-`resolution:`
-`500`
-`500`
+* `resolution:`
+* `500`
+* `500`
 
-`image:`
-`0`
-`0`
-`100`
-`100`
-`red.png`
+* `image:`
+* `0`
+* `0`
+* `100`
+* `100`
+* `red.png`

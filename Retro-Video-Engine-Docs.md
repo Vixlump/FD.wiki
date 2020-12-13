@@ -8,7 +8,7 @@ Presets Index:
 * [image:](https://github.com/Vixlump/FD/wiki/image)
 * [video:](https://github.com/Vixlump/FD/wiki/video)
 * sprite: (incomplete)
-* music:
+* [music:](https://github.com/Vixlump/FD/wiki/music)
 * sound:
 * item:
 * case:
